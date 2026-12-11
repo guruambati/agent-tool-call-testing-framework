@@ -52,9 +52,6 @@ flowchart TD
 ```
 agent-tool-call-testing-framework/
 ├── .github/workflows/ci.yml
-├── docs/
-│   ├── interview-notes.md
-│   └── resume-bullets.md
 ├── src/
 │   ├── tools/
 │   │   ├── base.py              # BaseTool, ToolCall dataclass, call history
@@ -158,12 +155,3 @@ Python 3.11 · pytest · dataclasses · time · uuid · GitHub Actions CI
 No external AI framework required — tools and agent runner are pure Python,
 making every test fast, deterministic, and runnable in CI without API keys.
 
----
-
-## Resume Bullets
-
-See [`docs/resume-bullets.md`](docs/resume-bullets.md)
-
-## Interview Notes
-
-See [`docs/interview-notes.md`](docs/interview-notes.md)
